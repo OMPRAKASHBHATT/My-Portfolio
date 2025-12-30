@@ -1,0 +1,4 @@
+project_id = "pwxnkgbetbxkqxdmulku"
+
+[functions.gudiya-chat]
+verify_jwt = false
